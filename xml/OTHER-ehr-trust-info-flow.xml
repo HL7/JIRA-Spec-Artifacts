@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<specification defaultWorkgroup="ehr" defaultVersion="1.0-ballot" url="https://www.hl7.org/documentcenter/public/ballots/2027JAN/downloads/EHR_ISO_TRUST_INFO_FLOW_E1_N1_2027JAN.pdf" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../schemas/specification.xsd">
+  <version code="1.0-ballot"/>
+  <page name="Title Page" key="title"/>
+  <page name="Foreword" key="foreword"/>
+  <page name="Introduction" key="introduction"/>
+  <page name="1. Scope" key="scope"/>
+  <page name="2. Normative references" key="normative-references"/>
+  <page name="3. Terms and definitions" key="terms-and-definitions"/>
+  <page name="4. Abbreviated terms" key="abbreviated-terms"/>
+  <page name="5. Truth, trust, end-to-end information flows and foundations of interoperability" key="truth-trust-foundations"/>
+  <page name="6. Trust characteristics in end-to-end information flow" key="trust-characteristics"/>
+  <page name="7. The trust constituency" key="trust-constituency"/>
+  <page name="8. Principles and objectives" key="principles-and-objectives"/>
+  <page name="8.1 Ensured trust" key="ensured-trust"/>
+  <page name="8.2 Trust constituency" key="principles-trust-constituency"/>
+  <page name="8.3 Health record rights" key="health-record-rights"/>
+  <page name="8.4 Health record obligations" key="health-record-obligations"/>
+  <page name="8.5 Health record composition" key="health-record-composition"/>
+  <page name="8.6 Human and business agents and their accountable actions" key="human-business-agents"/>
+  <page name="8.7 Device and system agents and their accountable actions" key="device-system-agents"/>
+  <page name="8.8 Scope of accountability" key="scope-of-accountability"/>
+  <page name="8.9 Provenance" key="provenance"/>
+  <page name="8.10 Authentication" key="authentication"/>
+  <page name="8.11 Auditability" key="auditability"/>
+  <page name="8.12 Chain of trust" key="chain-of-trust"/>
+  <page name="8.13 Faithfulness, permanence, persistence and indelibility" key="faithfulness-permanence-persistence-indelibility"/>
+  <page name="8.14 Data definition, data registry" key="data-definition-data-registry"/>
+  <page name="8.15 Data integrity" key="data-integrity"/>
+  <page name="8.16 Completeness" key="completeness"/>
+  <page name="9. Traceability" key="traceability"/>
+  <page name="9.1 Information flow perspectives" key="information-flow-perspectives"/>
+  <page name="9.2 Downstream information flow perspective - Subject of care" key="downstream-subject-of-care"/>
+  <page name="9.3 Downstream information flow perspective - Accountable agent(s) for health record content" key="downstream-accountable-agent"/>
+  <page name="9.4 Upstream perspective - Accountable agent(s) for health record access or view" key="upstream-accountable-agent"/>
+  <page name="10. Agents, actions and corresponding persistent record entries" key="agents-actions-record-entries"/>
+  <page name="10.1 Action, Record Entry Pattern" key="action-record-entry-pattern"/>
+  <page name="10.2 Agent takes action" key="agent-takes-action"/>
+  <page name="10.3 Agent documents action taken" key="agent-documents-action"/>
+  <page name="10.4 Agent stewards the record entry" key="agent-stewards-record-entry"/>
+  <page name="10.5 Agents and their accountability targets" key="agents-accountability-targets"/>
+  <page name="11. Key contexts for action instances and record entry instances" key="key-contexts"/>
+  <page name="11.1 Identity context" key="identity-context"/>
+  <page name="11.2 Accountability context" key="accountability-context"/>
+  <page name="11.3 Data integrity context" key="data-integrity-context"/>
+  <page name="11.4 Clinical context" key="clinical-context"/>
+  <page name="11.5 Administrative and operational context" key="administrative-operational-context"/>
+  <page name="11.6 Contexts in harmony" key="contexts-in-harmony"/>
+  <page name="12. Roles and relationships examples" key="roles-and-relationships"/>
+  <page name="12.1 Subject of care and provider relationships" key="subject-provider-relationships"/>
+  <page name="12.2 Health services" key="health-services"/>
+  <page name="12.3 Health record relationships" key="health-record-relationships"/>
+  <page name="12.4 Individuals, organizations and business unit relationships" key="individuals-organizations-business-units"/>
+  <page name="12.5 Inter-healthcare professional relationships" key="inter-healthcare-professional-relationships"/>
+  <page name="13. Record lifecycle events and CRUD (create, read, update, delete)" key="rle-and-crud"/>
+  <page name="14. Key lifecycle events in trusted end-to-end information flows" key="key-lifecycle-events"/>
+  <page name="15. Record lifecycle events and action instances" key="rle-and-action-instances"/>
+  <page name="15.1 Initial instance" key="rle-initial-instance"/>
+  <page name="15.1.1 Initial action instance" key="rle-initial-action-instance"/>
+  <page name="15.1.2 Record lifecycle event - Originate and retain record entry instance(s)" key="rle-originate-and-retain"/>
+  <page name="15.2 Subsequent instance" key="rle-subsequent-instance"/>
+  <page name="15.2.1 Subsequent action instance" key="rle-subsequent-action-instance"/>
+  <page name="15.2.2 Record lifecycle event - Amend (update) record entry instance(s)" key="rle-amend-update"/>
+  <page name="15.3 Record lifecycle event - Transform or translate" key="rle-transform-or-translate"/>
+  <page name="15.4 Record lifecycle event - Attest" key="rle-attest"/>
+  <page name="15.5 Record lifecycle event - Access or view" key="rle-access-or-view"/>
+  <page name="15.6 Record lifecycle event - Report (output)" key="rle-report-output"/>
+  <page name="15.7 Record lifecycle event - Disclose" key="rle-disclose"/>
+  <page name="15.8 Record lifecycle event - Transmit" key="rle-transmit"/>
+  <page name="15.9 Record lifecycle event - Receive and retain" key="rle-receive-and-retain"/>
+  <page name="15.10 Record lifecycle event - De-identify (anonymize)" key="rle-de-identify"/>
+  <page name="15.11 Record lifecycle event - Pseudonymize" key="rle-pseudonymize"/>
+  <page name="15.12 Record lifecycle event - Re-identify" key="rle-re-identify"/>
+  <page name="15.13 Record lifecycle event - Extract" key="rle-extract"/>
+  <page name="15.14 Record lifecycle event - Archive" key="rle-archive"/>
+  <page name="15.15 Record lifecycle event - Restore (from archive)" key="rle-restore"/>
+  <page name="15.16 Record lifecycle event - Destroy or delete" key="rle-destroy-or-delete"/>
+  <page name="15.17 Record lifecycle event - Deprecate" key="rle-deprecate"/>
+  <page name="15.18 Record lifecycle event - Reactivate (from delete or deprecate)" key="rle-reactivate"/>
+  <page name="15.19 Record lifecycle event - Merge" key="rle-merge"/>
+  <page name="15.20 Record lifecycle event - Unmerge" key="rle-unmerge"/>
+  <page name="15.21 Record lifecycle event - Link" key="rle-link"/>
+  <page name="15.22 Record lifecycle event - Unlink" key="rle-unlink"/>
+  <page name="15.23 Record lifecycle event - Add legal hold" key="rle-add-legal-hold"/>
+  <page name="15.24 Record lifecycle event - Remove legal hold" key="rle-remove-legal-hold"/>
+  <page name="15.25 Record lifecycle event - Verify" key="rle-verify"/>
+  <page name="15.26 Record lifecycle event - Encrypt" key="rle-encrypt"/>
+  <page name="15.27 Record lifecycle event - Decrypt" key="rle-decrypt"/>
+  <page name="15.28 Record lifecycle event - Copy content" key="rle-copy-content"/>
+  <page name="15.29 Record lifecycle event - Paste content" key="rle-paste-content"/>
+  <page name="15.30 Record lifecycle event - Correct content" key="rle-correct-content"/>
+  <page name="Annex A: HL7 Fast Health Interoperable Resources (FHIR)" key="annex-a-fhir"/>
+  <page name="Annex B: Lifecycle metadata captured in FHIR resources" key="annex-b-lifecycle-metadata"/>
+  <page name="Annex C: Sample lifecycle event sequence with FHIR resources" key="annex-c-sample-sequence"/>
+  <page name="Annex D: Lifecycle Event Sequence — Point of Origination to Point of Access" key="annex-d-dprov"/>
+  <page name="Bibliography" key="bibliography"/>
+</specification>
