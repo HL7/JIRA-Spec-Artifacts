@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<specification xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ballotUrl="http://hl7.org/fhir/uv/cql/3.0.0-202609-ballot" ciUrl="https://build.fhir.org/ig/HL7/cql-ig" defaultVersion="2.0.0" defaultWorkgroup="cds" gitUrl="https://github.com/HL7/cql-ig" url="http://hl7.org/fhir/uv/cql">
+<specification xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ballotUrl="http://hl7.org/fhir/uv/cql/3.0.0-202609-ballot" ciUrl="https://build.fhir.org/ig/HL7/cql-ig" defaultVersion="3.0.0" defaultWorkgroup="cds" gitUrl="https://github.com/HL7/cql-ig" url="http://hl7.org/fhir/uv/cql">
 <version code="current" url="https://build.fhir.org/ig/HL7/cql-ig"/>
-<version code="3.0.0-ballot" url="http://hl7.org/fhir/uv/cql/3.0.0-202609-ballot"/>
+<version code="3.0.0" url="http://hl7.org/fhir/uv/cql/3.0.0"/>
+<version code="3.0.0-ballot" deprecated="true" url="http://hl7.org/fhir/uv/cql/3.0.0-202609-ballot"/>
 <version code="2.0.0" url="http://hl7.org/fhir/uv/cql/STU2"/>
 <version code="2.0.0-ballot" deprecated="true" url="http://hl7.org/fhir/uv/cql/2025Jan"/>
 <version code="1.0.0" deprecated="true" url="http://hl7.org/fhir/uv/cql/STU1"/>
@@ -16,11 +17,13 @@
 <artifact deprecated="true" id="StructureDefinition/cqf-cqlAccessLevel" key="StructureDefinition-cqf-cqlAccessLevel" name="CQL Access Level"/>
 <artifact id="OperationDefinition/cql-cql" key="OperationDefinition-cql-cql" name="CQL CQL"/>
 <artifact id="StructureDefinition/cql-capabilitystatement" key="StructureDefinition-cql-capabilitystatement" name="CQL Capability Statement"/>
+<artifact id="CapabilityStatement/cql-cohort-evaluation-service" key="CapabilityStatement-cql-cohort-evaluation-service" name="CQL Cohort Evaluation Service"/>
 <artifact id="CodeSystem/cql-context-declaration-codes" key="CodeSystem-cql-context-declaration-codes" name="CQL Context Declaration Codes"/>
 <artifact id="ValueSet/cql-context-declaration" key="ValueSet-cql-context-declaration" name="CQL Context Declaration Value Set"/>
 <artifact id="StructureDefinition/cql-evaluatedResource" key="StructureDefinition-cql-evaluatedResource" name="CQL Evaluated Resource"/>
 <artifact id="CapabilityStatement/cql-evaluation-service" key="CapabilityStatement-cql-evaluation-service" name="CQL Evaluation Service"/>
 <artifact id="Library/CQLExample" key="Library-CQLExample" name="CQL Example"/>
+<artifact id="CapabilityStatement/cql-expression-evaluation-service" key="CapabilityStatement-cql-expression-evaluation-service" name="CQL Expression Evaluation Service"/>
 <artifact id="StructureDefinition/cql-fhirQueryPatternCoverage" key="StructureDefinition-cql-fhirQueryPatternCoverage" name="CQL FHIR Query Pattern Coverage"/>
 <artifact id="StructureDefinition/cql-groupdefinition" key="StructureDefinition-cql-groupdefinition" name="CQL Group Definition"/>
 <artifact id="OperationDefinition/cql-group-evaluate" key="OperationDefinition-cql-group-evaluate" name="CQL Group Evaluate"/>
@@ -30,8 +33,8 @@
 <artifact id="ImplementationGuide/example" key="ImplementationGuide-publishable-example" name="CQL ImplementationGuide Example"/>
 <artifact id="StructureDefinition/cql-library" key="StructureDefinition-cql-library" name="CQL Library"/>
 <artifact id="OperationDefinition/cql-library-evaluate" key="OperationDefinition-cql-library-evaluate" name="CQL Library Evaluate"/>
-<artifact id="StructureDefinition/cql-modelinfo" key="StructureDefinition-cql-modelinfo" name="CQL Model Info"/>
-<artifact id="StructureDefinition/cql-modelinfosettings" key="StructureDefinition-cql-modelinfosettings" name="CQL Model Info Settings"/>
+<artifact id="StructureDefinition/cql-modelinfo" key="StructureDefinition-cql-modelinfo" name="CQL ModelInfo"/>
+<artifact id="StructureDefinition/cql-modelinfosettings" key="StructureDefinition-cql-modelinfosettings" name="CQL ModelInfo Settings"/>
 <artifact id="StructureDefinition/cql-module" key="StructureDefinition-cql-module" name="CQL Module"/>
 <artifact id="StructureDefinition/cql-namespace" key="StructureDefinition-cql-namespace" name="CQL Namespace"/>
 <artifact id="StructureDefinition/cql-namespaceUri" key="StructureDefinition-cql-namespaceUri" name="CQL Namespace URI"/>
@@ -41,21 +44,35 @@
 <artifact id="StructureDefinition/cql-selectivity" key="StructureDefinition-cql-selectivity" name="CQL Selectivity"/>
 <artifact id="StructureDefinition/cql-structuredefinition" key="StructureDefinition-cql-structuredefinition" name="CQL StructureDefinition"/>
 <artifact deprecated="true" id="StructureDefinition/cqf-cqlType" key="StructureDefinition-cqf-cqlType" name="CQL Type"/>
+<artifact id="Library/ClaimCommon" key="Library-ClaimCommon" name="Claim Common"/>
+<artifact id="Library/ClaimCommonTests" key="Library-ClaimCommonTests" name="Claim Common Tests"/>
+<artifact id="Library/ClaimElements" key="Library-ClaimElements" name="Claim Elements"/>
+<artifact id="Library/ClaimElementsTests" key="Library-ClaimElementsTests" name="Claim Elements Tests"/>
+<artifact id="Library/ConditionCommon" key="Library-ConditionCommon" name="Condition Common"/>
+<artifact id="Library/ConditionCommonTests" key="Library-ConditionCommonTests" name="Condition Common Tests"/>
 <artifact id="ValueSet/context-type" key="ValueSet-context-type" name="Context Type"/>
 <artifact id="StructureDefinition/cql-dangersigns-profile-example" key="StructureDefinition-cql-dangersigns-profile-example" name="Danger signs"/>
 <artifact id="Library/ELMExample" key="Library-ELMExample" name="ELM Example"/>
 <artifact id="StructureDefinition/elm-json-library" key="StructureDefinition-elm-json-library" name="ELM JSON Library"/>
 <artifact deprecated="true" id="StructureDefinition/elm-library" key="StructureDefinition-elm-library" name="ELM Library"/>
 <artifact id="StructureDefinition/elm-xml-library" key="StructureDefinition-elm-xml-library" name="ELM XML Library"/>
+<artifact id="Library/EncounterCommon" key="Library-EncounterCommon" name="Encounter Common"/>
+<artifact id="Library/EncounterCommonTests" key="Library-EncounterCommonTests" name="Encounter Common Tests"/>
+<artifact id="ConceptMap/encounter-type-to-class-example" key="ConceptMap-encounter-type-to-class-example" name="Encounter Type to Encounter Class Example"/>
 <artifact id="Library/Example" key="Library-Example" name="Example"/>
 <artifact id="Group/ANCCohort" key="Group-ANCCohort" name="Example ANC Cohort"/>
 <artifact id="Group/ANCCohortDefinition" key="Group-ANCCohortDefinition" name="Example ANC Cohort Definition"/>
+<artifact id="Parameters/anc-cohort-evaluate-request" key="Parameters-anc-cohort-evaluate-request" name="Example ANC Cohort Evaluation Request"/>
+<artifact id="Parameters/anc-cohort-evaluation-result" key="Parameters-anc-cohort-evaluation-result" name="Example ANC Cohort Library Evaluation Result"/>
+<artifact id="Library/ANCCohortModuleDefinition" key="Library-ANCCohortModuleDefinition" name="Example ANC Cohort Module Definition"/>
+<artifact id="OperationOutcome/cql-evaluation-error-example" key="OperationOutcome-cql-evaluation-error-example" name="Example CQL Evaluation Error"/>
 <artifact id="Parameters/cql-options-example" key="Parameters-cql-options-example" name="Example CQL Operations Parameters"/>
 <artifact id="ValueSet/anc-b5-de51" key="ValueSet-anc-b5-de51" name="Example Danger Signs - Central cyanosis Codes"/>
 <artifact id="ValueSet/anc-b5-de49" key="ValueSet-anc-b5-de49" name="Example Danger Signs - No danger signs Codes"/>
 <artifact id="ValueSet/anc-b5-de50" key="ValueSet-anc-b5-de50" name="Example Danger signs Codes"/>
 <artifact id="ValueSet/publishable-example" key="ValueSet-publishable-example" name="Example Danger signs Codes Grouper"/>
 <artifact id="Parameters/cql-parameters-example" key="Parameters-cql-evaluationresult-example" name="Example Evaluation Result Parameters"/>
+<artifact id="Parameters/cql-library-evaluate-result-example" key="Parameters-cql-library-evaluate-result-example" name="Example Library Evaluation Result Parameters"/>
 <artifact id="Library/module-example" key="Library-module-example" name="Example Logic Library - Module Definition"/>
 <artifact deprecated="true" id="Parameters/qicore-modelinfosettings" key="Parameters-qicore-modelinfosettings" name="Example ModelInfo Settings Parameters"/>
 <artifact deprecated="true" id="Parameters/qicore-modelinfo-settings" key="Parameters-qicore-modelinfo-settings" name="Example ModelInfo Settings Parameters for the QICore Implementation Guide"/>
@@ -68,20 +85,32 @@
 <artifact id="Library/FHIRCommon" key="Library-FHIRCommon" name="FHIR Common"/>
 <artifact id="Library/FHIRCommonTests" key="Library-FHIRCommonTests" name="FHIR Common Tests"/>
 <artifact id="Library/FHIRHelpers" key="Library-FHIRHelpers" name="FHIR Helpers"/>
-<artifact id="Library/FHIRHelpersTests" key="Library-FHIRHelpersTests" name="FHIR HelpersTests"/>
+<artifact id="Library/FHIRHelpersTests" key="Library-FHIRHelpersTests" name="FHIR Helpers Tests"/>
 <artifact id="Library/FHIR-ModelInfo" key="Library-FHIR-ModelInfo" name="FHIR Model Definition"/>
 <artifact id="Parameters/fhir-modelinfo-settings" key="Parameters-fhir-modelinfo-settings" name="FHIR ModelInfo Settings"/>
 <artifact id="CapabilityStatement/cql-evaluation-service-example" key="CapabilityStatement-cql-evaluation-service-example" name="Library Evaluation Service Capability Statement Example"/>
+<artifact id="CodeSystem/mme-conversion-factors-example" key="CodeSystem-mme-conversion-factors-example" name="MME Conversion Factors Supplement Example"/>
+<artifact id="Library/MedicationCommon" key="Library-MedicationCommon" name="Medication Common"/>
+<artifact id="Library/MedicationCommonTests" key="Library-MedicationCommonTests" name="Medication Common Tests"/>
+<artifact id="Library/ObservationCommon" key="Library-ObservationCommon" name="Observation Common"/>
+<artifact id="Library/ObservationCommonTests" key="Library-ObservationCommonTests" name="Observation Common Tests"/>
+<artifact id="CodeSystem/organism-taxonomy-example" key="CodeSystem-organism-taxonomy-example" name="Organism Taxonomy Supplement Example"/>
 <artifact id="Library/ParameterExample" key="Library-ParameterExample" name="Parameter Example"/>
+<artifact id="Library/PatientCommon" key="Library-PatientCommon" name="Patient Common"/>
+<artifact id="Library/PatientCommonTests" key="Library-PatientCommonTests" name="Patient Common Tests"/>
 <artifact id="CodeSystem/query-pattern-coverage" key="CodeSystem-query-pattern-coverage" name="Query Pattern Coverage Code System"/>
 <artifact id="ValueSet/query-pattern-coverage" key="ValueSet-query-pattern-coverage" name="Query Pattern Coverage Value Set"/>
+<artifact id="CodeSystem/rxnorm-ingredient-strengths-example" key="CodeSystem-rxnorm-ingredient-strengths-example" name="RxNorm Ingredient Strengths Supplement Example"/>
 <artifact id="CodeSystem/selectivity-coverage" key="CodeSystem-selectivity-coverage" name="Selectivity Coverage Code System"/>
 <artifact id="ValueSet/selectivity-coverage" key="ValueSet-selectivity-coverage" name="Selectivity Coverage Value Set"/>
 <artifact id="CodeSystem/selectivity-form" key="CodeSystem-selectivity-form" name="Selectivity Form Code System"/>
 <artifact id="ValueSet/selectivity-form" key="ValueSet-selectivity-form" name="Selectivity Form Value Set"/>
 <artifact id="CodeSystem/selectivity-inclusivity" key="CodeSystem-selectivity-inclusivity" name="Selectivity Inclusivity Code System"/>
 <artifact id="ValueSet/selectivity-inclusivity" key="ValueSet-selectivity-inclusivity" name="Selectivity Inclusivity Value Set"/>
+<artifact id="Library/ServiceCommon" key="Library-ServiceCommon" name="Service Common"/>
+<artifact id="Library/ServiceCommonTests" key="Library-ServiceCommonTests" name="Service Common Tests"/>
 <artifact id="StructureDefinition/cql-specifichealthconcerns-profile-example" key="StructureDefinition-cql-specifichealthconcerns-profile-example" name="Specific health concern(s)"/>
+<artifact id="Library/TerminologyResourcesExample" key="Library-TerminologyResourcesExample" name="Terminology Resources Example"/>
 <artifact id="StructureDefinition/time-hasOffset" key="StructureDefinition-time-hasOffset" name="Time HasOffset"/>
 <artifact id="Library/TypeMappingExample" key="Library-TypeMappingExample" name="Type Mapping Example"/>
 <artifact id="Library/USCoreExample-ModelInfo" key="Library-USCoreExample-ModelInfo" name="USCore Example Model Definition"/>
@@ -89,20 +118,34 @@
 <page key="NA" name="(NA)"/>
 <page key="many" name="(many)"/>
 <page deprecated="true" key="acknowledgements" name="Acknowledgements"/>
+<page key="architectural-guidance" name="Architectural Guidance"/>
 <page key="artifacts" name="Artifacts Summary"/>
 <page key="capabilities" name="Capabilities"/>
 <page key="changes" name="Changes"/>
+<page key="patterns-claims" name="Claim Patterns"/>
+<page key="cohort-definitions" name="Cohort Definitions"/>
+<page key="patterns-condition" name="Condition and Allergy Patterns"/>
 <page key="conformance" name="Conformance"/>
+<page key="requirements" name="Conformance Requirements Index"/>
+<page key="conventions" name="Conventions"/>
 <page key="downloads" name="Downloads"/>
+<page key="patterns-encounter" name="Encounter Patterns"/>
 <page key="extensions" name="Extensions"/>
 <page key="fhir-modelinfo" name="FHIR ModelInfo"/>
+<page key="query-patterns" name="FHIR Query Patterns"/>
 <page key="index" name="Home"/>
+<page key="reference" name="Library Reference"/>
+<page key="patterns-medications" name="Medication Patterns"/>
+<page key="patterns-observation" name="Observation Patterns"/>
 <page key="operations" name="Operations"/>
+<page key="patterns-patient" name="Patient Patterns"/>
 <page key="patterns" name="Patterns"/>
 <page key="profiles" name="Profiles"/>
+<page key="patterns-service" name="Service and Device Patterns"/>
 <page key="toc" name="Table of Contents"/>
 <page key="terminology" name="Terminology"/>
 <page key="using-cql" name="Using CQL"/>
 <page key="using-elm" name="Using ELM"/>
 <page key="using-modelinfo" name="Using ModelInfo"/>
+<page key="worked-example" name="Worked Example"/>
 </specification>
