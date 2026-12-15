@@ -28,11 +28,20 @@
 <artifact id="ConceptMap/LOINCtoICFMDSSectionK" key="ConceptMap-LOINCtoICFMDSSectionK" name="LOINC to ICF Mapping - MDS Section K"/>
 <artifact id="ConceptMap/LOINCtoICFPHQ9" key="ConceptMap-LOINCtoICFPHQ9" name="LOINC to ICF Mapping - PHQ-9"/>
 <artifact deprecated="true" id="ConceptMap/LOINCtoICFPromise10" key="ConceptMap-LOINCtoICFPromise10" name="LOINC to ICF Mapping - PROMIS-10"/>
+<artifact id="Requirements/fromNarrative" key="Requirements-fromNarrative" name="Narrative Conformance Statements"/>
+<artifact id="SearchParameter/NutritionIntake-patient" key="SearchParameter-NutritionIntake-patient" name="NutritionIntake-patient"/>
 <artifact deprecated="true" id="SearchParameter/NutritionOrder-encounter" key="SearchParameter-NutritionOrder-encounter" name="NutritionOrder-encounter"/>
 <artifact deprecated="true" id="SearchParameter/NutritionOrder-identifier" key="SearchParameter-NutritionOrder-identifier" name="NutritionOrder-identifier"/>
 <artifact id="SearchParameter/NutritionOrder-orderer" key="SearchParameter-NutritionOrder-orderer" name="NutritionOrder-orderer"/>
 <artifact deprecated="true" id="SearchParameter/NutritionOrder-subject" key="SearchParameter-NutritionOrder-subject" name="NutritionOrder-subject"/>
 <artifact id="StructureDefinition/event-location" key="StructureDefinition-event-location" name="ObservationEventLocation"/>
+<artifact id="ValueSet/pfe-nutrition-product-category" key="ValueSet-pfe-nutrition-product-category" name="PFE Categories of Nutrition Products"/>
+<artifact id="ValueSet/pfe-clinicalimpression-status-reason" key="ValueSet-pfe-clinicalimpression-status-reason" name="PFE ClinicalImpression Status Reason"/>
+<artifact id="ValueSet/pfe-allergen-class" key="ValueSet-pfe-allergen-class" name="PFE Codes for Allergen Classes"/>
+<artifact id="ValueSet/pfe-nutrition-product-nutrient" key="ValueSet-pfe-nutrition-product-nutrient" name="PFE Codes for Nutrition Product Nutrients"/>
+<artifact id="ValueSet/pfe-measurement-property" key="ValueSet-pfe-measurement-property" name="PFE Codes for Product Characteristics"/>
+<artifact id="StructureDefinition/pfe-nutrition-intake-status" key="StructureDefinition-pfe-nutrition-intake-status" name="PFE Nutrition Intake Status"/>
+<artifact id="ValueSet/pfe-not-consumed-reason" key="ValueSet-pfe-not-consumed-reason" name="PFE Reasons for why a food item was not consumed"/>
 <artifact id="StructureDefinition/pfe-device-request-additional-requester" key="StructureDefinition-pfe-device-request-additional-requester" name="PFEDeviceRequestAdditionalRequester"/>
 <artifact id="StructureDefinition/pfe-device-request-clinical-justification" key="StructureDefinition-pfe-device-request-clinical-justification" name="PFEDeviceRequestClinicalJustification"/>
 <artifact id="StructureDefinition/pfe-device-request-location" key="StructureDefinition-pfe-device-request-location" name="PFEDeviceRequestLocation"/>
@@ -160,7 +169,9 @@
 <artifact id="DiagnosticReport/PFEIG-Narrative-History-Cognitive-Status-1" key="Observation-PFEIG-Narrative-History-Cognitive-Status-1" name="PFEIG-Narrative-History-Cognitive-Status-1"/>
 <artifact deprecated="true" id="DiagnosticReport/PFEIG-Narrative-History-Functional-Status-1" key="Observation-PFEIG-Narrative-History-Functional-Status-1" name="PFEIG-Narrative-History-Functional-Status-1"/>
 <artifact id="Observation/PFEIG-Nested-Collection-Mobility" key="Observation-PFEIG-Nested-Collection-Mobility" name="PFEIG-Nested-Collection-Mobility"/>
+<artifact id="Basic/PFEIG-NutritionIntake-RenalSupplement" key="Basic-PFEIG-NutritionIntake-RenalSupplement" name="PFEIG-NutritionIntake-RenalSupplement"/>
 <artifact id="NutritionOrder/PFEIG-NutritionOrder-SNFDischargeDiet" key="NutritionOrder-PFEIG-NutritionOrder-SNFDischargeDiet" name="PFEIG-NutritionOrder-SNFDischargeDiet"/>
+<artifact id="Basic/PFEIG-NutritionProduct-RenalSupplement" key="Basic-PFEIG-NutritionProduct-RenalSupplement" name="PFEIG-NutritionProduct-RenalSupplement"/>
 <artifact id="Organization/PFEIG-Org-01" key="Organization-PFEIG-Org-01" name="PFEIG-Org-01"/>
 <artifact id="Organization/PFEIG-Org-02" key="Organization-PFEIG-Org-02" name="PFEIG-Org-02"/>
 <artifact id="Organization/PFEIG-Org-03" key="Organization-PFEIG-Org-03" name="PFEIG-Org-03"/>
@@ -224,7 +235,7 @@
 <artifact id="PractitionerRole/PFEIG-provider-role-neurologist" key="PractitionerRole-PFEIG-provider-role-neurologist" name="PFEIG-provider-role-neurologist"/>
 <artifact id="PractitionerRole/PFEIG-provider-role-pcp" key="PractitionerRole-PFEIG-provider-role-pcp" name="PFEIG-provider-role-pcp"/>
 <artifact deprecated="true" id="StructureDefinition/pfe-observation-abstract" key="StructureDefinition-pfe-observation-abstract" name="Personal Functioning and Engagement Abstract Observation"/>
-<artifact id="ValueSet/pfe-assistance-required-vs" key="ValueSet-pfe-assistance-required-vs" name="Personal Functioning and Engagement Assistance Required Value Set"/>
+<artifact deprecated="true" id="ValueSet/pfe-assistance-required-vs" key="ValueSet-pfe-assistance-required-vs" name="Personal Functioning and Engagement Assistance Required Value Set"/>
 <artifact id="ValueSet/pfe-body-structures-vs" key="ValueSet-pfe-body-structures-vs" name="Personal Functioning and Engagement Body Structures Value Set"/>
 <artifact id="CapabilityStatement/pacio-pfe-cap" key="CapabilityStatement-pacio-pfe-cap" name="Personal Functioning and Engagement Capability Statement"/>
 <artifact deprecated="true" id="CodeSystem/pfe-category-cs" key="CodeSystem-pfe-category-cs" name="Personal Functioning and Engagement Category"/>
@@ -235,10 +246,10 @@
 <artifact id="StructureDefinition/pfe-condition-encounter-diagnosis" key="StructureDefinition-pfe-condition-encounter-diagnosis" name="Personal Functioning and Engagement Condition Encounter Diagnosis Profile"/>
 <artifact id="StructureDefinition/pfe-condition-problems-health-concerns" key="StructureDefinition-pfe-condition-problems-health-concerns" name="Personal Functioning and Engagement Condition Problems and Health Concerns Profile"/>
 <artifact id="ValueSet/pfe-deviceassociation-relationship-vs" key="ValueSet-pfe-deviceassociation-relationship-vs" name="Personal Functioning and Engagement Device Association Relationship Value Set"/>
-<artifact id="ValueSet/pfe-device-parameter-code-vs" key="ValueSet-pfe-device-parameter-code-vs" name="Personal Functioning and Engagement Device Parameter Code Value Set"/>
+<artifact deprecated="true" id="ValueSet/pfe-device-parameter-code-vs" key="ValueSet-pfe-device-parameter-code-vs" name="Personal Functioning and Engagement Device Parameter Code Value Set"/>
 <artifact id="StructureDefinition/pfe-device" key="StructureDefinition-pfe-device" name="Personal Functioning and Engagement Device Profile"/>
 <artifact id="StructureDefinition/pfe-device-request" key="StructureDefinition-pfe-device-request" name="Personal Functioning and Engagement Device Request Profile"/>
-<artifact id="ValueSet/pfe-device-type" key="ValueSet-pfe-device-type" name="Personal Functioning and Engagement Device Type Value Set"/>
+<artifact deprecated="true" id="ValueSet/pfe-device-type" key="ValueSet-pfe-device-type" name="Personal Functioning and Engagement Device Type Value Set"/>
 <artifact id="StructureDefinition/pfe-diagnostic-report-note-exchange" key="StructureDefinition-pfe-diagnostic-report-note-exchange" name="Personal Functioning and Engagement Diagnostic Report Note Exchange Profile"/>
 <artifact id="ValueSet/pfe-domestic-life-vs" key="ValueSet-pfe-domestic-life-vs" name="Personal Functioning and Engagement Domestic Life Value Set"/>
 <artifact deprecated="true" id="ValueSet/pfe-example-obs-vs" key="ValueSet-pfe-example-obs-vs" name="Personal Functioning and Engagement Example Observations Value Set"/>
@@ -255,7 +266,9 @@
 <artifact id="ValueSet/pfe-mobility-vs" key="ValueSet-pfe-mobility-vs" name="Personal Functioning and Engagement Mobility Value Set"/>
 <artifact id="StructureDefinition/pfe-narrative-history-of-status" key="StructureDefinition-pfe-narrative-history-of-status" name="Personal Functioning and Engagement Narrative History of Status"/>
 <artifact id="ValueSet/pfe-neuromusculoskeletal-vs" key="ValueSet-pfe-neuromusculoskeletal-vs" name="Personal Functioning and Engagement Neuromusculoskeletal and Movement Related Functions Value Set"/>
+<artifact id="StructureDefinition/pfe-nutrition-intake" key="StructureDefinition-pfe-nutrition-intake" name="Personal Functioning and Engagement Nutrition Intake Profile"/>
 <artifact id="StructureDefinition/pfe-nutrition-order" key="StructureDefinition-pfe-nutrition-order" name="Personal Functioning and Engagement Nutrition Order Profile"/>
+<artifact id="StructureDefinition/pfe-nutrition-product" key="StructureDefinition-pfe-nutrition-product" name="Personal Functioning and Engagement Nutrition Product Profile"/>
 <artifact deprecated="true" id="StructureDefinition/pfe-observation" key="StructureDefinition-pfe-observation" name="Personal Functioning and Engagement Observation"/>
 <artifact id="ValueSet/pfe-panel-vs" key="ValueSet-pfe-panel-vs" name="Personal Functioning and Engagement Panel Value Set"/>
 <artifact id="ValueSet/pfe-products-and-technology-vs" key="ValueSet-pfe-products-and-technology-vs" name="Personal Functioning and Engagement Products and Technology Value Set"/>
@@ -265,7 +278,7 @@
 <artifact id="StructureDefinition/pfe-service-request" key="StructureDefinition-pfe-service-request" name="Personal Functioning and Engagement Service Request Profile"/>
 <artifact id="StructureDefinition/pfe-observation-single" key="StructureDefinition-pfe-observation-single" name="Personal Functioning and Engagement Single Observation"/>
 <artifact id="ValueSet/pfe-structures-voice-and-speech-vs" key="ValueSet-pfe-structures-voice-and-speech-vs" name="Personal Functioning and Engagement Structures Involved in Voice and Speech Value Set"/>
-<artifact id="ValueSet/pfe-survey-category-vs" key="ValueSet-pfe-survey-category-vs" name="Personal Functioning and Engagement Survey Value Set"/>
+<artifact deprecated="true" id="ValueSet/pfe-survey-category-vs" key="ValueSet-pfe-survey-category-vs" name="Personal Functioning and Engagement Survey Value Set"/>
 <artifact id="ValueSet/pfe-us-core-category-vs" key="ValueSet-pfe-us-core-category-vs" name="Personal Functioning and Engagement US Core Value Set"/>
 <artifact id="StructureDefinition/pfe-use-of-device" key="StructureDefinition-pfe-use-of-device" name="Personal Functioning and Engagement Use of Device"/>
 <artifact deprecated="true" id="ValueSet/pfe-loinc-snomed-vs" key="ValueSet-pfe-loinc-snomed-vs" name="Personal Functioning and Engagement ValueSet LOINC SNOMED"/>
@@ -281,7 +294,7 @@
 <page key="domains" name="Domains"/>
 <page key="downloads" name="Downloads"/>
 <page key="formal_specification" name="Formal Specification"/>
-<page key="index" name="Home"/>
+<page key="index" name="Index"/>
 <page key="personal_functioning_and_engagement_use_case" name="Personal Functioning and Engagement Use Case"/>
 <page key="security_and_data_sharing" name="Security and Data Sharing"/>
 <page key="structured_data_capture" name="Structured Data Capture"/>
